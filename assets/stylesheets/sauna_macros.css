@@ -1,0 +1,13 @@
+/* Sauna Macros for Redmine */
+div.sauna-heater {
+  margin: 0.8em 0;
+  padding: 0.4em 0.9em;
+  border-left: 4px solid #b5651d;
+  background: #fbf6f0;
+  max-width: 46em;
+}
+div.sauna-heater p { margin: 0.35em 0; }
+div.sauna-heater .sauna-heater-answer { font-size: 1.1em; }
+div.sauna-heater .sauna-heater-note { color: #6b3d12; }
+div.sauna-heater .sauna-heater-source { color: #666; font-size: 0.9em; }
+span.sauna-temp { white-space: nowrap; border-bottom: 1px dotted #999; }
